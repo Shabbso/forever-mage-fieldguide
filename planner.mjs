@@ -65,13 +65,25 @@ function render() {
   const [best] = plan.runs;
   const summary = $('next-goals');
   summary.replaceChildren();
-  const buySummary = buy ? node('p',node('strong',buy.ready ? 'PvP purchase available · ' : 'Next PvP target · '),
-    entity(buy.id),' · ',chapterLink('battlegrounds','See cost and alternatives →')) :
-    node('p','No eligible upgrade stands out in the tracked Honor list. ',chapterLink('battlegrounds','Review PvP gear →'));
-  summary.append(buySummary);
-  if (best) summary.append(node('p',node('strong','Next run · '),best.name,' · ',
-    best.reasons[0].id ? entity(best.reasons[0].id) : best.reasons[0].text,' ',chapterLink('dungeons','See ranked runs →')));
-  else summary.append(node('p','No remaining upgrade surfaced from the tracked dungeon targets.'));
+  function nextGoal(label, title, chapter, action, description) {
+    const card = node('div', node('small', label), node('h4', title));
+    card.className = 'next-goal';
+    if (description) card.append(node('p', description));
+    card.append(chapterLink(chapter, action));
+    return card;
+  }
+  summary.append(nextGoal(
+    buy?.ready ? 'PvP purchase available' : 'Next PvP target',
+    buy ? entity(buy.id) : 'No eligible Honor upgrade',
+    'battlegrounds', 'See cost and alternatives →', buy ? displayPrice(buy) : ''
+  ));
+  if (best) {
+    const reason = best.reasons[0];
+    summary.append(nextGoal('Next run', best.name, 'dungeons', 'See ranked runs →',
+      reason.id ? entity(reason.id) : reason.text));
+  } else {
+    summary.append(nextGoal('Next run', 'No remaining dungeon upgrade', 'dungeons', 'Review dungeon targets →'));
+  }
   const actual = ['leftTrinket','rightTrinket'].map(k=>snapshot.gear[k]?.name || 'Empty');
   const effective = ['leftTrinket','rightTrinket'].map(k=>plan.gear[k]?.name || 'Empty');
   summary.append(node('p',node('strong','Combat trinkets · '),effective.join(' + '),
@@ -84,10 +96,11 @@ function render() {
   if (buy?.id !== 274444 && plan.needsInsignia && plan.rank >= 2)
     pvp.append(node('p','Rank 2 unlock available · ',entity(274444),'. Save 5,250 Honor if you want the control break before another purchase.'));
   for (const [i,b] of plan.buys.slice(0,3).entries()) {
-    const p = node('p',node('strong',i===0?'Next · ':'Alternative · '),entity(b.id));
+    const p = node('div',node('small',i === 0 ? 'Next purchase' : 'Alternative'),entity(b.id));
+    p.className = 'purchase-row';
     if (b.result) p.append(' for ',entity(b.result));
-    p.append(' — ',displayPrice(b));
-    if (b.id !== 274444) p.append(' Compared with ',b.baseline,'.');
+    p.append(node('p',displayPrice(b)));
+    if (b.id !== 274444) p.append(node('small','Compared with ',b.baseline,'.'));
     pvp.append(p);
   }
   if (!buy) pvp.append(node('p','No eligible improvement in the tracked rare pieces, seals or insignia. Recheck after gaining rank or changing equipment.'));

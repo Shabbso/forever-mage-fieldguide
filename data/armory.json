@@ -1,0 +1,252 @@
+{
+  "version": 1,
+  "character": "shab-so",
+  "updated": "2026-12-23T19:45:17Z",
+  "gear": {
+    "head": {
+      "id": 10219,
+      "name": "Elegant Circlet of the Sorcerer",
+      "bonus": [
+        12745
+      ],
+      "stats": {
+        "Intellect": 19,
+        "Stamina": 11,
+        "Spell Power": 10
+      },
+      "effects": [],
+      "type": "HEAD"
+    },
+    "neck": {
+      "id": 12035,
+      "name": "Obsidian Pendant of the Sorcerer",
+      "bonus": [
+        12745
+      ],
+      "stats": {
+        "Intellect": 10,
+        "Stamina": 6,
+        "Spell Power": 5
+      },
+      "effects": [],
+      "type": "NECK"
+    },
+    "shoulder": {
+      "id": 10063,
+      "name": "Duskwoven Amice of the Sorcerer",
+      "bonus": [
+        12745
+      ],
+      "stats": {
+        "Intellect": 12,
+        "Stamina": 7,
+        "Spell Power": 6
+      },
+      "effects": [],
+      "type": "SHOULDER"
+    },
+    "back": {
+      "id": 10258,
+      "name": "Adventurer's Cape of the Sorcerer",
+      "bonus": [
+        12745
+      ],
+      "stats": {
+        "Intellect": 11,
+        "Stamina": 6,
+        "Spell Power": 6
+      },
+      "effects": [],
+      "type": "CLOAK"
+    },
+    "chest": {
+      "id": 10104,
+      "name": "Councillor's Tunic of the Sorcerer",
+      "bonus": [
+        12745
+      ],
+      "stats": {
+        "Intellect": 19,
+        "Stamina": 11,
+        "Spell Power": 10
+      },
+      "effects": [],
+      "type": "CHEST"
+    },
+    "wrist": {
+      "id": 10136,
+      "name": "High Councillor's Bracers of the Sorcerer",
+      "bonus": [
+        12745
+      ],
+      "stats": {
+        "Intellect": 11,
+        "Stamina": 6,
+        "Spell Power": 6
+      },
+      "effects": [],
+      "type": "WRIST"
+    },
+    "hand": {
+      "id": 10019,
+      "name": "Dreamweave Gloves",
+      "bonus": [],
+      "stats": {
+        "Intellect": 4,
+        "Spell Power": 18,
+        "Spirit": 7
+      },
+      "effects": [],
+      "type": "HAND"
+    },
+    "waist": {
+      "id": 10144,
+      "name": "High Councillor's Sash of the Sorcerer",
+      "bonus": [
+        12745
+      ],
+      "stats": {
+        "Intellect": 15,
+        "Stamina": 8,
+        "Spell Power": 7
+      },
+      "effects": [],
+      "type": "WAIST"
+    },
+    "leg": {
+      "id": 10101,
+      "name": "Councillor's Pants of the Sorcerer",
+      "bonus": [
+        12745
+      ],
+      "stats": {
+        "Intellect": 18,
+        "Stamina": 10,
+        "Spell Power": 9
+      },
+      "effects": [],
+      "type": "LEGS"
+    },
+    "foot": {
+      "id": 10211,
+      "name": "Elegant Boots of the Sorcerer",
+      "bonus": [
+        12745
+      ],
+      "stats": {
+        "Intellect": 14,
+        "Stamina": 8,
+        "Spell Power": 7
+      },
+      "effects": [],
+      "type": "FEET"
+    },
+    "leftFinger": {
+      "id": 275738,
+      "name": "Jereman's Bauble",
+      "bonus": [],
+      "stats": {
+        "Intellect": 11,
+        "Spell Power": 15,
+        "Spirit": 7
+      },
+      "effects": [],
+      "type": "FINGER"
+    },
+    "rightFinger": {
+      "id": 11976,
+      "name": "Sardonyx Knuckle of the Sorcerer",
+      "bonus": [
+        12745
+      ],
+      "stats": {
+        "Intellect": 9,
+        "Stamina": 5,
+        "Spell Power": 4
+      },
+      "effects": [],
+      "type": "FINGER"
+    },
+    "leftTrinket": {
+      "id": 260308,
+      "name": "Hyjal Postal Clasp",
+      "bonus": [],
+      "stats": {
+        "Frost Resistance": 10,
+        "Nature Resistance": 10
+      },
+      "effects": [
+        "Equip: Increases running and swimming speed by 5%."
+      ],
+      "type": "TRINKET"
+    },
+    "rightTrinket": {
+      "id": 19141,
+      "name": "Luffa",
+      "bonus": [],
+      "stats": {},
+      "effects": [
+        "Use: Removes 1 Bleed effect. While in or on Water, removes all Bleed, Disease, and Poison effects. (5 Min Cooldown)"
+      ],
+      "type": "TRINKET"
+    },
+    "weapon": {
+      "id": 15219,
+      "name": "Dimensional Blade of Magic",
+      "bonus": [
+        12917
+      ],
+      "stats": {
+        "Intellect": 11,
+        "Spell Power": 52
+      },
+      "effects": [],
+      "type": "WEAPON"
+    },
+    "offhand": {
+      "id": 221344,
+      "name": "Personal Spellbook",
+      "bonus": [],
+      "stats": {
+        "Intellect": 9,
+        "Spell Power": 16
+      },
+      "effects": [],
+      "type": "HOLDABLE"
+    },
+    "ranged": {
+      "id": 6729,
+      "name": "Fizzle's Zippy Lighter",
+      "bonus": [],
+      "stats": {
+        "Intellect": 3,
+        "Spell Power": 4
+      },
+      "effects": [],
+      "type": "RANGEDRIGHT"
+    },
+    "shirt": {
+      "id": 4344,
+      "name": "Brown Linen Shirt",
+      "bonus": [],
+      "stats": {},
+      "effects": [],
+      "type": "BODY"
+    },
+    "tabard": {
+      "id": 5976,
+      "name": "Guild Tabard",
+      "bonus": [],
+      "stats": {},
+      "effects": [],
+      "type": "TABARD"
+    }
+  },
+  "rank": 0,
+  "talents": {
+    "Arcane": 38,
+    "Fire": 10,
+    "Frost": 3
+  },
+  "precision": 3
+}

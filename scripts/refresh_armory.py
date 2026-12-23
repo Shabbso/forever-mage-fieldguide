@@ -1,0 +1,83 @@
+"""Export only the public armory fields consumed by Shab So's guide."""
+import json
+import os
+import re
+import sys
+from datetime import datetime
+from html.parser import HTMLParser
+from pathlib import Path
+import subprocess
+
+ARMORY = "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/shab-so/"
+SLOTS = "head neck shoulder back chest wrist hand waist leg foot leftFinger rightFinger leftTrinket rightTrinket weapon offhand ranged shirt tabard".split()
+
+
+class ModelParser(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.in_model = False
+        self.parts = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "script":
+            self.in_model = dict(attrs).get("id") == "model"
+
+    def handle_endtag(self, tag):
+        if tag == "script":
+            self.in_model = False
+
+    def handle_data(self, data):
+        if self.in_model:
+            self.parts.append(data)
+
+
+def normalize(page):
+    parser = ModelParser()
+    parser.feed(page)
+    source = re.sub(r"^\s*(?:window\.)?model\s*=\s*", "", "".join(parser.parts))
+    payload, _ = json.JSONDecoder().raw_decode(source)
+    state = next(m["initialState"] for m in payload["reactMounts"] if m["id"] == "character-profile-mount")
+    c = state["character"]
+    if (c["slug"], c["region"], c["class"]["slug"], c["level"]) != ("shab-so", "us", "mage", 60):
+        raise ValueError("Unexpected armory character")
+    gear = {}
+    for slot in SLOTS:
+        v = c["gear"].get(slot)
+        if not v:
+            continue
+        if not isinstance(v.get("id"), int) or not v.get("name"):
+            raise ValueError(f"Incomplete item in {slot}")
+        gear[slot] = {
+            "id": v["id"], "name": v["name"], "bonus": v.get("bonus_list", []),
+            "stats": {s["type"]["name"]: s["value"] for s in v.get("stats", [])},
+            "effects": [s["description"] for s in v.get("spells", []) if s.get("description")],
+            "type": v.get("inventory_type", {}).get("type", ""),
+        }
+    if len(gear) < 8:
+        raise ValueError("Incomplete equipment response; retaining previous snapshot")
+    updated = c["lastUpdatedTimestamp"]["iso8601"]
+    datetime.fromisoformat(updated.replace("Z", "+00:00"))
+    return {"version": 1, "character": "shab-so", "updated": updated, "gear": gear,
+            "rank": c.get("pvp", {}).get("rank", {}).get("value"),
+            "talents": {spec["name"]: spec["spentPoints"] for spec in c["specs"]},
+            "precision": next((t["rank"] for spec in c["specs"] for t in spec["talents"] if t["name"] == "Precision"), 0)}
+
+
+def main():
+    dest = Path(sys.argv[1])
+    page = subprocess.check_output(["curl", "--fail", "--silent", "--show-error", "--location",
+                                    "--retry", "2", "--max-time", "30", ARMORY], text=True)
+    data = normalize(page)
+    if dest.exists():
+        old = json.loads(dest.read_text())
+        if old["updated"] > data["updated"]:
+            raise ValueError("Blizzard returned an older snapshot")
+    dest.parent.mkdir(exist_ok=True, parents=True)
+    tmp = dest.with_suffix(".tmp")
+    tmp.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n")
+    os.replace(tmp, dest)
+    print(f"Shab So: {len(data['gear'])} slots as of {data['updated']}")
+
+
+if __name__ == "__main__":
+    main()

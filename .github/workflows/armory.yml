@@ -1,0 +1,31 @@
+name: Refresh Shab's armory
+on:
+  schedule:
+    - cron: '17 */2 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: shab-armory-feed
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read Blizzard armory and publish changed gear
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch origin armory-data
+          git worktree add -b feed ../feed FETCH_HEAD
+          python3 scripts/refresh_armory.py ../feed/armory.json
+          cd ../feed
+          if ! git diff --quiet -- armory.json; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add armory.json
+            git commit -m 'Refresh public armory snapshot'
+            git push origin HEAD:armory-data
+          fi

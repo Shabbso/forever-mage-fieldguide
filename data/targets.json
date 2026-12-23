@@ -1,0 +1,586 @@
+{
+  "items": {
+    "11623": {
+      "name": "Spritecaster Cape",
+      "stats": {
+        "Intellect": 6,
+        "Stamina": 5,
+        "Spirit": 6,
+        "Spell Power": 14
+      }
+    },
+    "11662": {
+      "name": "Ban'thok Sash",
+      "stats": {
+        "Intellect": 10,
+        "Stamina": 10,
+        "Spell Power": 12
+      },
+      "hit": 1.0
+    },
+    "13938": {
+      "name": "Bonecreeper Stylus",
+      "stats": {
+        "Intellect": 5,
+        "Spell Power": 11
+      }
+    },
+    "13968": {
+      "name": "Eye of the Beast",
+      "stats": {}
+    },
+    "16683": {
+      "name": "Magister's Bindings",
+      "stats": {
+        "Intellect": 13,
+        "Stamina": 6,
+        "Spirit": 6
+      }
+    },
+    "16686": {
+      "name": "Magister's Crown",
+      "stats": {
+        "Intellect": 30,
+        "Stamina": 10,
+        "Spell Power": 11
+      }
+    },
+    "16687": {
+      "name": "Magister's Leggings",
+      "stats": {
+        "Intellect": 15,
+        "Stamina": 12,
+        "Spirit": 21,
+        "Spell Power": 7
+      },
+      "hit": 0.9
+    },
+    "18385": {
+      "name": "Robe of Everlasting Night",
+      "stats": {
+        "Intellect": 13,
+        "Stamina": 11,
+        "Spirit": 5,
+        "Spell Power": 27
+      }
+    },
+    "18468": {
+      "name": "Royal Seal of Eldre'Thalas",
+      "stats": {}
+    },
+    "18497": {
+      "name": "Sublime Wristguards",
+      "stats": {
+        "Intellect": 10,
+        "Stamina": 6,
+        "Spirit": 6,
+        "Spell Power": 12
+      }
+    },
+    "18681": {
+      "name": "Burial Shawl",
+      "stats": {
+        "Intellect": 16,
+        "Stamina": 4,
+        "Spell Power": 20
+      }
+    },
+    "18727": {
+      "name": "Crimson Felt Hat",
+      "stats": {
+        "Intellect": 10,
+        "Stamina": 8,
+        "Spirit": 10,
+        "Spell Power": 30
+      }
+    },
+    "19141": {
+      "name": "Luffa",
+      "stats": {}
+    },
+    "20036": {
+      "name": "Fire Ruby",
+      "stats": {}
+    },
+    "20037": {
+      "name": "Arcane Crystal Pendant",
+      "stats": {
+        "Intellect": 6,
+        "Spell Power": 16
+      }
+    },
+    "22231": {
+      "name": "Kayser's Boots of Precision",
+      "stats": {
+        "Intellect": 18,
+        "Stamina": 11,
+        "Spell Power": 4
+      },
+      "hit": 1.0
+    },
+    "22267": {
+      "name": "Spellweaver's Turban",
+      "stats": {
+        "Spirit": 13,
+        "Spell Power": 33
+      },
+      "hit": 1.0
+    },
+    "22268": {
+      "name": "Draconic Infused Emblem",
+      "stats": {}
+    },
+    "22403": {
+      "name": "Nacreous Shell Necklace",
+      "stats": {
+        "Intellect": 8,
+        "Stamina": 7,
+        "Spell Power": 9
+      },
+      "hit": 1.0
+    },
+    "272453": {
+      "name": "Premier Magus Footwraps",
+      "stats": {
+        "Intellect": 12,
+        "Stamina": 19,
+        "Spell Power": 9
+      }
+    },
+    "272454": {
+      "name": "Premier Magus Cuffs",
+      "stats": {
+        "Intellect": 6,
+        "Stamina": 15,
+        "Spell Power": 7
+      }
+    },
+    "272455": {
+      "name": "Premier Magus Gloves",
+      "stats": {
+        "Intellect": 10,
+        "Stamina": 19,
+        "Spell Power": 12
+      }
+    },
+    "272456": {
+      "name": "Premier Magus Belt",
+      "stats": {
+        "Intellect": 10,
+        "Stamina": 20,
+        "Spell Power": 8
+      }
+    },
+    "272457": {
+      "name": "Premier Magus Hood",
+      "stats": {
+        "Intellect": 12,
+        "Stamina": 25,
+        "Spell Power": 11
+      }
+    },
+    "272458": {
+      "name": "Premier Magus Pants",
+      "stats": {
+        "Intellect": 11,
+        "Stamina": 26,
+        "Spell Power": 14
+      }
+    },
+    "272459": {
+      "name": "Premier Magus Robes",
+      "stats": {
+        "Intellect": 10,
+        "Stamina": 25,
+        "Spell Power": 14
+      }
+    },
+    "272498": {
+      "name": "Premier Warlord's Magus Cowl",
+      "stats": {
+        "Intellect": 15,
+        "Stamina": 38,
+        "Spell Power": 14
+      }
+    },
+    "272499": {
+      "name": "Premier General's Magus Trousers",
+      "stats": {
+        "Intellect": 18,
+        "Stamina": 35,
+        "Spell Power": 19
+      }
+    },
+    "272500": {
+      "name": "Premier Warlord's Magus Raiment",
+      "stats": {
+        "Intellect": 13,
+        "Stamina": 35,
+        "Spell Power": 19
+      }
+    },
+    "272501": {
+      "name": "Premier General's Magus Amice",
+      "stats": {
+        "Intellect": 17,
+        "Stamina": 27,
+        "Spell Power": 12
+      }
+    },
+    "272502": {
+      "name": "Premier Legionnaire's Magus Sash",
+      "stats": {
+        "Intellect": 15,
+        "Stamina": 27,
+        "Spell Power": 14
+      }
+    },
+    "272503": {
+      "name": "Premier Legionnaire's Magus Cuffs",
+      "stats": {
+        "Intellect": 10,
+        "Stamina": 21,
+        "Spell Power": 12
+      }
+    },
+    "272504": {
+      "name": "Premier Centurion's Magus Boots",
+      "stats": {
+        "Intellect": 15,
+        "Stamina": 27,
+        "Spell Power": 14
+      }
+    },
+    "272505": {
+      "name": "Premier Champion's Magus Handguards",
+      "stats": {
+        "Intellect": 15,
+        "Stamina": 27,
+        "Spell Power": 14
+      }
+    },
+    "272680": {
+      "name": "Premier Magus Mantle",
+      "stats": {
+        "Intellect": 10,
+        "Stamina": 20,
+        "Spell Power": 7
+      }
+    },
+    "274444": {
+      "name": "Greater Insignia of the Horde",
+      "stats": {}
+    },
+    "275229": {
+      "name": "Premier Emboldened Shoulder Seal",
+      "stats": {}
+    },
+    "275238": {
+      "name": "Premier Emboldened Chest Seal",
+      "stats": {}
+    },
+    "275239": {
+      "name": "Premier Emboldened Hands Seal",
+      "stats": {}
+    },
+    "275240": {
+      "name": "Premier Emboldened Wrist Seal",
+      "stats": {}
+    },
+    "275241": {
+      "name": "Premier Emboldened Head Seal",
+      "stats": {}
+    },
+    "275242": {
+      "name": "Premier Emboldened Legs Seal",
+      "stats": {}
+    },
+    "275243": {
+      "name": "Premier Emboldened Feet Seal",
+      "stats": {}
+    },
+    "275244": {
+      "name": "Premier Emboldened Belt Seal",
+      "stats": {}
+    },
+    "280023": {
+      "name": "Nanaya's Control Spire",
+      "stats": {
+        "Intellect": 19,
+        "Spell Power": 72
+      }
+    },
+    "280057": {
+      "name": "Robes of Dark Summons",
+      "stats": {
+        "Stamina": 14,
+        "Spell Power": 21
+      },
+      "hit": 1.8
+    }
+  },
+  "dungeons": [
+    {
+      "key": "dm-east",
+      "name": "Dire Maul East & library",
+      "targets": [
+        {
+          "id": 18468,
+          "slot": "trinket",
+          "source": "Kildrath · class book turn-in"
+        }
+      ]
+    },
+    {
+      "key": "lbrs",
+      "name": "Lower Blackrock Spire",
+      "targets": [
+        {
+          "id": 22231,
+          "slot": "foot",
+          "source": "War Master Voone"
+        },
+        {
+          "id": 16683,
+          "slot": "wrist",
+          "source": "Spire trash"
+        }
+      ]
+    },
+    {
+      "key": "ubrs",
+      "name": "Upper Blackrock Spire",
+      "targets": [
+        {
+          "id": 22267,
+          "slot": "head",
+          "source": "General Drakkisath"
+        },
+        {
+          "id": 22268,
+          "slot": "trinket",
+          "source": "General Drakkisath"
+        },
+        {
+          "id": 13968,
+          "slot": "trinket",
+          "source": "Thrall · For The Horde! reward"
+        }
+      ]
+    },
+    {
+      "key": "brd",
+      "name": "Blackrock Depths",
+      "targets": [
+        {
+          "id": 11662,
+          "slot": "waist",
+          "source": "Ok’thor · arena"
+        },
+        {
+          "id": 11623,
+          "slot": "back",
+          "source": "Houndmaster Grebmar"
+        }
+      ]
+    },
+    {
+      "key": "scholo",
+      "name": "Scholomance",
+      "targets": [
+        {
+          "id": 13938,
+          "slot": "ranged",
+          "source": "Darkmaster Gandling"
+        },
+        {
+          "id": 16686,
+          "slot": "head",
+          "source": "Darkmaster Gandling"
+        },
+        {
+          "id": 18681,
+          "slot": "shoulder",
+          "source": "Lower chamber bosses"
+        }
+      ]
+    },
+    {
+      "key": "strat-live",
+      "name": "Stratholme, living side",
+      "targets": [
+        {
+          "id": 22403,
+          "slot": "neck",
+          "source": "Cannon Master Willey"
+        }
+      ]
+    },
+    {
+      "key": "strat-dead",
+      "name": "Stratholme, undead side",
+      "targets": [
+        {
+          "id": 18727,
+          "slot": "head",
+          "source": "Magistrate Barthilas"
+        },
+        {
+          "id": 16687,
+          "slot": "leg",
+          "source": "Baron Rivendare"
+        }
+      ]
+    },
+    {
+      "key": "blackmaw",
+      "name": "Blackmaw Hold",
+      "targets": [
+        {
+          "id": 280057,
+          "slot": "chest",
+          "source": "Impaan the Imprisoner"
+        }
+      ]
+    },
+    {
+      "key": "shapers",
+      "name": "The Shaper’s Terrace",
+      "targets": [
+        {
+          "id": 280023,
+          "slot": "twohand",
+          "source": "Nanaya"
+        }
+      ]
+    },
+    {
+      "key": "dm-north",
+      "name": "Dire Maul North",
+      "targets": [
+        {
+          "id": 18497,
+          "slot": "wrist",
+          "source": "Guard Mol’dar or Guard Slip’kik"
+        }
+      ]
+    },
+    {
+      "key": "dm-west",
+      "name": "Dire Maul West",
+      "targets": [
+        {
+          "id": 18385,
+          "slot": "chest",
+          "source": "Immol’thar"
+        }
+      ]
+    },
+    {
+      "key": "temple",
+      "name": "Sunken Temple",
+      "targets": [
+        {
+          "id": 20037,
+          "slot": "neck",
+          "source": "Morphaz · class quest turn-in"
+        },
+        {
+          "id": 20036,
+          "slot": "trinket",
+          "source": "Morphaz · class quest turn-in"
+        }
+      ]
+    }
+  ],
+  "pvp": [
+    {
+      "id": 272455,
+      "epic": 272505,
+      "seal": 275239,
+      "slot": "hand",
+      "honor": 7500,
+      "marks": 10,
+      "bg": "Warsong",
+      "rank": 10,
+      "sealCost": 2250
+    },
+    {
+      "id": 272680,
+      "epic": 272501,
+      "seal": 275229,
+      "slot": "shoulder",
+      "honor": 6350,
+      "marks": 10,
+      "bg": "Arathi",
+      "rank": 12,
+      "sealCost": 2250
+    },
+    {
+      "id": 272458,
+      "epic": 272499,
+      "seal": 275242,
+      "slot": "leg",
+      "honor": 9000,
+      "marks": 15,
+      "bg": "Warsong",
+      "rank": 12,
+      "sealCost": 2650
+    },
+    {
+      "id": 272453,
+      "epic": 272504,
+      "seal": 275243,
+      "slot": "foot",
+      "honor": 7500,
+      "marks": 10,
+      "bg": "Darkspear",
+      "rank": 9,
+      "sealCost": 1500
+    },
+    {
+      "id": 272459,
+      "epic": 272500,
+      "seal": 275238,
+      "slot": "chest",
+      "honor": 9350,
+      "marks": 15,
+      "bg": "Arathi",
+      "rank": 13,
+      "sealCost": 2650
+    },
+    {
+      "id": 272457,
+      "epic": 272498,
+      "seal": 275241,
+      "slot": "head",
+      "honor": 9000,
+      "marks": 15,
+      "bg": "Alterac",
+      "rank": 13,
+      "sealCost": 2650
+    },
+    {
+      "id": 272454,
+      "epic": 272503,
+      "seal": 275240,
+      "slot": "wrist",
+      "honor": 4500,
+      "marks": 10,
+      "bg": "Warsong",
+      "rank": 8,
+      "sealCost": 1200
+    },
+    {
+      "id": 272456,
+      "epic": 272502,
+      "seal": 275244,
+      "slot": "waist",
+      "honor": 6000,
+      "marks": 10,
+      "bg": "Arathi",
+      "rank": 8,
+      "sealCost": 1500
+    }
+  ]
+}

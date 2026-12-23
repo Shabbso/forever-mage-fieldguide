@@ -15,7 +15,8 @@
         "Spell Power": 10
       },
       "effects": [],
-      "type": "HEAD"
+      "type": "HEAD",
+      "hit": 0
     },
     "neck": {
       "id": 12035,
@@ -29,7 +30,8 @@
         "Spell Power": 5
       },
       "effects": [],
-      "type": "NECK"
+      "type": "NECK",
+      "hit": 0
     },
     "shoulder": {
       "id": 10063,
@@ -43,7 +45,8 @@
         "Spell Power": 6
       },
       "effects": [],
-      "type": "SHOULDER"
+      "type": "SHOULDER",
+      "hit": 0
     },
     "back": {
       "id": 10258,
@@ -57,7 +60,8 @@
         "Spell Power": 6
       },
       "effects": [],
-      "type": "CLOAK"
+      "type": "CLOAK",
+      "hit": 0
     },
     "chest": {
       "id": 10104,
@@ -71,7 +75,8 @@
         "Spell Power": 10
       },
       "effects": [],
-      "type": "CHEST"
+      "type": "CHEST",
+      "hit": 0
     },
     "wrist": {
       "id": 10136,
@@ -85,7 +90,8 @@
         "Spell Power": 6
       },
       "effects": [],
-      "type": "WRIST"
+      "type": "WRIST",
+      "hit": 0
     },
     "hand": {
       "id": 10019,
@@ -97,7 +103,8 @@
         "Spirit": 7
       },
       "effects": [],
-      "type": "HAND"
+      "type": "HAND",
+      "hit": 0
     },
     "waist": {
       "id": 10144,
@@ -111,7 +118,8 @@
         "Spell Power": 7
       },
       "effects": [],
-      "type": "WAIST"
+      "type": "WAIST",
+      "hit": 0
     },
     "leg": {
       "id": 10101,
@@ -125,7 +133,8 @@
         "Spell Power": 9
       },
       "effects": [],
-      "type": "LEGS"
+      "type": "LEGS",
+      "hit": 0
     },
     "foot": {
       "id": 10211,
@@ -139,7 +148,8 @@
         "Spell Power": 7
       },
       "effects": [],
-      "type": "FEET"
+      "type": "FEET",
+      "hit": 0
     },
     "leftFinger": {
       "id": 275738,
@@ -151,7 +161,8 @@
         "Spirit": 7
       },
       "effects": [],
-      "type": "FINGER"
+      "type": "FINGER",
+      "hit": 0
     },
     "rightFinger": {
       "id": 11976,
@@ -165,7 +176,8 @@
         "Spell Power": 4
       },
       "effects": [],
-      "type": "FINGER"
+      "type": "FINGER",
+      "hit": 0
     },
     "leftTrinket": {
       "id": 260308,
@@ -178,7 +190,8 @@
       "effects": [
         "Equip: Increases running and swimming speed by 5%."
       ],
-      "type": "TRINKET"
+      "type": "TRINKET",
+      "hit": 0
     },
     "rightTrinket": {
       "id": 19141,
@@ -188,7 +201,8 @@
       "effects": [
         "Use: Removes 1 Bleed effect. While in or on Water, removes all Bleed, Disease, and Poison effects. (5 Min Cooldown)"
       ],
-      "type": "TRINKET"
+      "type": "TRINKET",
+      "hit": 0
     },
     "weapon": {
       "id": 15219,
@@ -201,7 +215,8 @@
         "Spell Power": 52
       },
       "effects": [],
-      "type": "WEAPON"
+      "type": "WEAPON",
+      "hit": 0
     },
     "offhand": {
       "id": 221344,
@@ -212,7 +227,8 @@
         "Spell Power": 16
       },
       "effects": [],
-      "type": "HOLDABLE"
+      "type": "HOLDABLE",
+      "hit": 0
     },
     "ranged": {
       "id": 6729,
@@ -223,7 +239,8 @@
         "Spell Power": 4
       },
       "effects": [],
-      "type": "RANGEDRIGHT"
+      "type": "RANGEDRIGHT",
+      "hit": 0
     },
     "shirt": {
       "id": 4344,
@@ -231,7 +248,8 @@
       "bonus": [],
       "stats": {},
       "effects": [],
-      "type": "BODY"
+      "type": "BODY",
+      "hit": 0
     },
     "tabard": {
       "id": 5976,
@@ -239,7 +257,8 @@
       "bonus": [],
       "stats": {},
       "effects": [],
-      "type": "TABARD"
+      "type": "TABARD",
+      "hit": 0
     }
   },
   "rank": 0,
@@ -248,5 +267,6 @@
     "Fire": 10,
     "Frost": 3
   },
-  "precision": 3
+  "precision": 3,
+  "acquiredPvp": []
 }

@@ -1,0 +1,6 @@
+## Interface: 16001
+## Title: Shab's Field Guide
+## Notes: Type /shabguide to copy a snapshot for the level 60 mage field guide.
+## Author: Shabbso
+## Version: 1.0.0
+FieldGuide.lua

@@ -35,3 +35,11 @@ summary{cursor:pointer;padding:14px 0;font-weight:bold;color:var(--plum)}summary
 [hidden]{display:none!important}
 @media(max-width:760px){.journal{display:flex;align-items:center;gap:8px;margin:8px 0 0}.journal small{display:none}.journal progress{width:70px}.journal span{font-size:11px}}
 #record-preview{background:#1c1c31;color:#fff4db;border:2px solid #b69358;border-radius:6px;max-width:min(400px,92vw);width:100%;padding:16px 20px 20px;box-shadow:0 10px 60px #0009}#record-preview::backdrop{background:#17192799}.preview-header{display:flex;align-items:center;justify-content:space-between;color:#dec69a}.preview-header small{font:12px system-ui;text-transform:uppercase;letter-spacing:.06em}.preview-header button{background:transparent;color:#fff4db;border:1px solid #9a8669;border-radius:3px;width:35px;height:35px;cursor:pointer}.preview-header form{margin:0}#record-name{font-size:22px;margin:5px 0;color:#ffd283}#record-description{white-space:pre-line;font:15px/1.5 system-ui;margin-bottom:14px}#record-source{color:#b8d1ff}
+
+.planner-panel{padding:2px 18px 12px;border:1px solid var(--line);border-left:3px solid var(--plum);background:#f2e5ce;margin:18px 0}
+.planner-panel h3{margin-top:14px}.planner-panel h4{margin:15px 0 4px;color:var(--plum)}.planner-panel p{margin:6px 0 12px}
+.planner-panel button{background:var(--plum);color:#fff6dc;border:1px solid #5d344b;border-radius:3px;padding:7px 12px;cursor:pointer;font:600 14px system-ui}
+.planner-panel button:disabled{opacity:.65;cursor:wait}.planner-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:8px 0}
+.planner-panel textarea{display:block;width:100%;font:14px monospace;padding:8px;border:1px solid #998469;background:#fffaf1;color:var(--ink)}
+.planner-panel ol,.planner-panel ul{padding-left:23px}.planner-panel li{margin:.45em 0}.planner-panel code{overflow-wrap:anywhere}
+#planner-status,#gear-asof,#report-status,.planner-meta{font:14px/1.5 system-ui;color:#59493e}

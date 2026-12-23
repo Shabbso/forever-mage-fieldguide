@@ -41,7 +41,12 @@
     }
     chapterSelect.value = active.id;
     document.title = active.querySelector('h2').textContent + ' · Shab So’s field guide';
-    if (moveFocus) {
+    if (location.hash === '#sync-panel') {
+      const panel = document.querySelector('#sync-panel');
+      panel.open = true;
+      if (moveFocus) panel.querySelector('summary').focus({preventScroll:true});
+      requestAnimationFrame(() => panel.scrollIntoView({block:'start'}));
+    } else if (moveFocus) {
       active.querySelector('h2').focus({preventScroll:true});
       active.scrollIntoView({block:'start'});
     }

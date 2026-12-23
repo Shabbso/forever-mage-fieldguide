@@ -1,6 +1,8 @@
 """Export only the public armory fields consumed by Shab So's guide."""
 import json
 import os
+from html import unescape
+from concurrent.futures import ThreadPoolExecutor
 import re
 import sys
 from datetime import datetime
@@ -63,15 +65,50 @@ def normalize(page):
             "precision": next((t["rank"] for spec in c["specs"] for t in spec["talents"] if t["name"] == "Precision"), 0)}
 
 
+def passive_hit(item):
+    # Use Forever's item tooltip percentages. Armory stat ratings and on-use
+    # trinket effects are not interchangeable with permanent spell hit.
+    suffix = ":".join(str(v) for v in item.get("bonus", []))
+    url = f"https://nether.wowhead.com/forever/tooltip/item/{item['id']}?bonus={suffix}"
+    try:
+        result = subprocess.check_output(["curl", "-fsSL", "--max-time", "10", url], text=True)
+        markup = json.loads(result)["tooltip"].split("<!--itemEffects:1-->")[0]
+        plain = " ".join(unescape(re.sub("<[^>]*>", " ", markup)).split())
+        match = re.search(r"Equip: (?:Improves|Increases) your chance to hit (?:with spells )?by (\d+(?:\.\d+)?)%", plain)
+        return float(match[1]) if match else 0
+    except (subprocess.SubprocessError, ValueError, KeyError):
+        return None
+
+
+def apply_hit(gear, previous):
+    missing = []
+    for slot, item in gear.items():
+        old = previous.get(slot, {})
+        if old.get("id") == item["id"] and old.get("bonus") == item["bonus"] and old.get("hit") is not None:
+            item["hit"] = old["hit"]
+        else:
+            missing.append(item)
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        for item, hit in zip(missing, pool.map(passive_hit, missing)):
+            item["hit"] = hit
+
+
 def main():
     dest = Path(sys.argv[1])
     page = subprocess.check_output(["curl", "--fail", "--silent", "--show-error", "--location",
                                     "--retry", "2", "--max-time", "30", ARMORY], text=True)
     data = normalize(page)
+    # Keep acquired PvP pieces visible when the player logs out in dungeon gear.
+    pvp_items = {274444, 272680, *range(272453, 272460), *range(272498, 272506)}
+    acquired = {item["id"] for item in data["gear"].values()} & pvp_items
+    old = {}
     if dest.exists():
         old = json.loads(dest.read_text())
         if old["updated"] > data["updated"]:
             raise ValueError("Blizzard returned an older snapshot")
+        acquired.update(set(old.get("acquiredPvp", [])) & pvp_items)
+    apply_hit(data["gear"], old.get("gear", {}))
+    data["acquiredPvp"] = sorted(acquired)
     dest.parent.mkdir(exist_ok=True, parents=True)
     tmp = dest.with_suffix(".tmp")
     tmp.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n")

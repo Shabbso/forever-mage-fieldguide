@@ -1,7 +1,7 @@
 {
   "version": 1,
   "character": "shab-so",
-  "updated": "2026-12-23T19:45:17Z",
+  "updated": "2026-12-24T01:45:07Z",
   "gear": {
     "head": {
       "id": 10219,
@@ -263,10 +263,9 @@
   },
   "rank": 0,
   "talents": {
-    "Arcane": 38,
-    "Fire": 10,
-    "Frost": 3
+    "Arcane": 17,
+    "Frost": 34
   },
-  "precision": 3,
+  "precision": 0,
   "acquiredPvp": []
 }

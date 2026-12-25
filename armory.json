@@ -1,7 +1,7 @@
 {
   "version": 1,
   "character": "shab-so",
-  "updated": "2026-12-24T23:40:44Z",
+  "updated": "2026-12-25T05:26:22Z",
   "gear": {
     "head": {
       "id": 10219,
@@ -194,12 +194,12 @@
       "hit": 0
     },
     "rightTrinket": {
-      "id": 19141,
-      "name": "Luffa",
+      "id": 11122,
+      "name": "Carrot on a Stick",
       "bonus": [],
       "stats": {},
       "effects": [
-        "Use: Removes 1 Bleed effect. While in or on Water, removes all Bleed, Disease, and Poison effects. (5 Min Cooldown)"
+        "Equip: Increases mount speed by 3%."
       ],
       "type": "TRINKET",
       "hit": 0
@@ -263,9 +263,10 @@
   },
   "rank": 0,
   "talents": {
-    "Arcane": 17,
-    "Frost": 34
+    "Arcane": 32,
+    "Fire": 16,
+    "Frost": 3
   },
-  "precision": 0,
+  "precision": 3,
   "acquiredPvp": []
 }

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "character": "shab-so",
-  "updated": "2026-12-26T23:40:08Z",
+  "updated": "2026-12-27T04:14:51Z",
   "gear": {
     "head": {
       "id": 10219,
@@ -49,15 +49,13 @@
       "hit": 0
     },
     "back": {
-      "id": 10258,
-      "name": "Adventurer's Cape of the Sorcerer",
-      "bonus": [
-        12745
-      ],
+      "id": 19085,
+      "name": "Frostwolf Advisor's Cloak",
+      "bonus": [],
       "stats": {
-        "Intellect": 11,
-        "Stamina": 6,
-        "Spell Power": 6
+        "Stamina": 11,
+        "Spell Power": 14,
+        "Frost Resistance": 5
       },
       "effects": [],
       "type": "CLOAK",
@@ -107,15 +105,14 @@
       "hit": 0
     },
     "waist": {
-      "id": 10144,
-      "name": "High Councillor's Sash of the Sorcerer",
-      "bonus": [
-        12745
-      ],
+      "id": 19090,
+      "name": "Frostwolf Cloth Belt",
+      "bonus": [],
       "stats": {
-        "Intellect": 15,
-        "Stamina": 8,
-        "Spell Power": 7
+        "Intellect": 10,
+        "Stamina": 11,
+        "Spell Power": 18,
+        "Frost Resistance": 5
       },
       "effects": [],
       "type": "WAIST",
@@ -231,12 +228,11 @@
       "hit": 0
     },
     "ranged": {
-      "id": 6729,
-      "name": "Fizzle's Zippy Lighter",
+      "id": 19108,
+      "name": "Wand of Biting Cold",
       "bonus": [],
       "stats": {
-        "Intellect": 3,
-        "Spell Power": 4
+        "Frost Damage": 16
       },
       "effects": [],
       "type": "RANGEDRIGHT",
@@ -252,8 +248,8 @@
       "hit": 0
     },
     "tabard": {
-      "id": 5976,
-      "name": "Guild Tabard",
+      "id": 19031,
+      "name": "Frostwolf Battle Tabard",
       "bonus": [],
       "stats": {},
       "effects": [],

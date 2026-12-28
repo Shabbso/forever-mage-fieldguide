@@ -1,7 +1,7 @@
 {
   "version": 1,
   "character": "shab-so",
-  "updated": "2026-12-28T04:03:54Z",
+  "updated": "2026-12-28T16:50:48Z",
   "gear": {
     "head": {
       "id": 10219,
@@ -218,11 +218,12 @@
       "hit": 0
     },
     "ranged": {
-      "id": 19108,
-      "name": "Wand of Biting Cold",
+      "id": 6729,
+      "name": "Fizzle's Zippy Lighter",
       "bonus": [],
       "stats": {
-        "Frost Damage": 16
+        "Intellect": 3,
+        "Spell Power": 4
       },
       "effects": [],
       "type": "RANGEDRIGHT",
@@ -249,9 +250,10 @@
   },
   "rank": 0,
   "talents": {
-    "Arcane": 17,
-    "Frost": 34
+    "Arcane": 32,
+    "Fire": 16,
+    "Frost": 3
   },
-  "precision": 0,
+  "precision": 3,
   "acquiredPvp": []
 }

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "character": "shab-so",
-  "updated": "2026-12-27T15:45:18Z",
+  "updated": "2026-12-28T04:03:54Z",
   "gear": {
     "head": {
       "id": 10219,
@@ -191,40 +191,30 @@
       "hit": 0
     },
     "rightTrinket": {
-      "id": 19141,
-      "name": "Luffa",
+      "id": 17907,
+      "name": "Frostwolf Insignia Rank 4",
       "bonus": [],
-      "stats": {},
+      "stats": {
+        "Dodge": 12,
+        "Health Per 5 Sec.": 18,
+        "Frost Resistance": 8
+      },
       "effects": [
-        "Use: Removes 1 Bleed effect. While in or on Water, removes all Bleed, Disease, and Poison effects. (5 Min Cooldown)"
+        "Use: Returns you to the sanctuary of Frostwolf Keep. (2 Min Cooldown)"
       ],
       "type": "TRINKET",
       "hit": 0
     },
     "weapon": {
-      "id": 15219,
-      "name": "Dimensional Blade of Magic",
-      "bonus": [
-        12917
-      ],
-      "stats": {
-        "Intellect": 11,
-        "Spell Power": 52
-      },
-      "effects": [],
-      "type": "WEAPON",
-      "hit": 0
-    },
-    "offhand": {
-      "id": 221344,
-      "name": "Personal Spellbook",
+      "id": 19101,
+      "name": "Whiteout Staff",
       "bonus": [],
       "stats": {
-        "Intellect": 9,
-        "Spell Power": 16
+        "Intellect": 25,
+        "Stamina": 25
       },
       "effects": [],
-      "type": "HOLDABLE",
+      "type": "TWOHWEAPON",
       "hit": 0
     },
     "ranged": {

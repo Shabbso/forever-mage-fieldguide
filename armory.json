@@ -1,18 +1,19 @@
 {
   "version": 1,
   "character": "shab-so",
-  "updated": "2026-12-28T16:50:48Z",
+  "updated": "2026-12-29T08:04:17Z",
   "gear": {
     "head": {
-      "id": 10219,
-      "name": "Elegant Circlet of the Sorcerer",
+      "id": 272457,
+      "name": "Premier Magus Hood",
       "bonus": [
-        12745
+        13899
       ],
       "stats": {
-        "Intellect": 19,
-        "Stamina": 11,
-        "Spell Power": 10
+        "Intellect": 12,
+        "Stamina": 25,
+        "Critical Strike": 7,
+        "Spell Power": 11
       },
       "effects": [],
       "type": "HEAD",
@@ -218,12 +219,11 @@
       "hit": 0
     },
     "ranged": {
-      "id": 6729,
-      "name": "Fizzle's Zippy Lighter",
+      "id": 19108,
+      "name": "Wand of Biting Cold",
       "bonus": [],
       "stats": {
-        "Intellect": 3,
-        "Spell Power": 4
+        "Frost Damage": 16
       },
       "effects": [],
       "type": "RANGEDRIGHT",
@@ -248,12 +248,13 @@
       "hit": 0
     }
   },
-  "rank": 0,
+  "rank": 1,
   "talents": {
-    "Arcane": 32,
-    "Fire": 16,
-    "Frost": 3
+    "Arcane": 17,
+    "Frost": 34
   },
-  "precision": 3,
-  "acquiredPvp": []
+  "precision": 0,
+  "acquiredPvp": [
+    272457
+  ]
 }

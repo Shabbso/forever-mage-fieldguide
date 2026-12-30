@@ -1,7 +1,7 @@
 {
   "version": 1,
   "character": "shab-so",
-  "updated": "2026-12-29T17:28:35Z",
+  "updated": "2026-12-30T05:49:25Z",
   "gear": {
     "head": {
       "id": 272457,
@@ -93,15 +93,19 @@
       "hit": 0
     },
     "hand": {
-      "id": 10019,
-      "name": "Dreamweave Gloves",
-      "bonus": [],
+      "id": 272455,
+      "name": "Premier Magus Gloves",
+      "bonus": [
+        13899
+      ],
       "stats": {
-        "Intellect": 4,
-        "Spell Power": 18,
-        "Spirit": 7
+        "Intellect": 10,
+        "Stamina": 19,
+        "Spell Power": 12
       },
-      "effects": [],
+      "effects": [
+        "Equip: Increases the damage absorbed by your Mana Shield by 285."
+      ],
       "type": "HAND",
       "hit": 0
     },
@@ -248,13 +252,14 @@
       "hit": 0
     }
   },
-  "rank": 1,
+  "rank": 2,
   "talents": {
     "Arcane": 17,
     "Frost": 34
   },
   "precision": 0,
   "acquiredPvp": [
+    272455,
     272457
   ]
 }

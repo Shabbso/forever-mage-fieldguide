@@ -1,7 +1,7 @@
 {
   "version": 1,
   "character": "shab-so",
-  "updated": "2026-12-30T05:49:25Z",
+  "updated": "2026-12-30T17:18:10Z",
   "gear": {
     "head": {
       "id": 272457,
@@ -252,7 +252,7 @@
       "hit": 0
     }
   },
-  "rank": 2,
+  "rank": 3,
   "talents": {
     "Arcane": 17,
     "Frost": 34
